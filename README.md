@@ -2,6 +2,8 @@
 
 **Who should get an offer, and is paying for targeting worth it?**
 
+**Live app: <https://rider-incentive-uplift.streamlit.app/>**
+
 An uplift analysis of a real randomised e-mail test (64,000 customers, three arms), used as a stand-in for a rider-incentive experiment: the offer is the treatment, and visits, purchases and spend are the outcomes. It covers experiment integrity checks, average effects, a formal test for whether customers react differently, uplift models, budget-aware targeting policies evaluated by inverse-propensity weighting, and a live explorer app.
 
 **The short answer:** the average effect is large and causal. Customers genuinely differ in how they react, and a model can rank them. But on this data, **no targeting rule is proven better than e-mailing everyone**, and the README shows exactly why and how big a test would settle it.
